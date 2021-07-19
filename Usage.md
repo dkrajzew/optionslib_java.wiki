@@ -1,7 +1,11 @@
 # Interface
-The major interface to the options is the class "OptionCont".
+The major interface to the options is the class "OptionsCont".
 
-I usually have a method (function) that builds an OptionsCont, fills it with options and calls the parsing method to set the values given on the command line.
+I usually have a method (function) that builds an OptionsCont, fills it with options and calls the parsing method to set the values given on the command line. What it does first is to build the options interface.
+
+```
+ OptionsCont options = new OptionsCont();
+```
 
 # Adding Options
 An option is added to the OptionsCont using the "add" method:
