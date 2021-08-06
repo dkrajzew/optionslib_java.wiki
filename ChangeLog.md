@@ -1,4 +1,10 @@
 ## master
+
+### New features
+* writing templates
+* writing configurations
+
+### Debugging
 * correcting misspelled "synonyms"
 * improved error reporting
 * API extensions
