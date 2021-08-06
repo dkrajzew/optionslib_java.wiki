@@ -58,3 +58,5 @@ To print the help screen use the static method ```void printHelp(PrintStream os,
 
 A basic behaviour for an 80-characters wide terminal could be: ```OptionIO.printHelp(System.out, 80, 2, 2, 1);```
 
+# Further information
+* [doxygen class documentation](https://www.krajzewicz.de/docs/optionslib_java)
