@@ -54,7 +54,7 @@ If you have many options, it may make sense to group them thematically. Use the 
 
 In addition, you may add a head and a tail to your help screen that preceed, follow the list of options, respectively. This is done using ```void setHelpHeadAndTail(String head, String tail)```.
 
-To print the help screen use ```void printHelp(PrintStream os, int maxWidth, int optionIndent, int divider, int sectionIndent)```.
+To print the help screen use the static method ```void printHelp(PrintStream os, int maxWidth, int optionIndent, int divider, int sectionIndent)``` from the OptionsIO class.
 
-A basic behaviour for an 80-characters wide terminal could be: ```options.printHelp(System.out, 80, 2, 2, 1);```
+A basic behaviour for an 80-characters wide terminal could be: ```OptionIO.printHelp(System.out, 80, 2, 2, 1);```
 
