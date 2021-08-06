@@ -15,7 +15,7 @@ An option is added to the OptionsCont using the "add" method:
  void add(String name, char abbr, Option option);
 ```
 
-Please notice that neither the full name nor the abbreviation contain the leading "--" or "-", respectively. One usually does not use an abbeviation only.
+Please notice that neither the full name nor the abbreviation contain the leading "--" or "-", respectively. One usually does not use an abbreviation only.
 
 The option is a new built instance of one of:
 * Option_Bool
