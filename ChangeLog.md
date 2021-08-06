@@ -1,4 +1,4 @@
-## version 1.2
+## version 1.2 (06.08.2021)
 
 ### New features
 * writing templates
@@ -16,5 +16,5 @@
   * OptionsCont: added ```public String getHelpHead()``` for retrieving the head of the help output
   * OptionsCont: added ```public String getHelpTail()``` for retrieving the tail of the help output
 
-## version 1.0
+## version 1.0 (08.10.2019)
 * base
