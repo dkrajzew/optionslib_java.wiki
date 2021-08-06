@@ -1,4 +1,4 @@
-## master
+## version 1.2
 
 ### New features
 * writing templates
@@ -16,5 +16,5 @@
   * OptionsCont: added ```public String getHelpHead()``` for retrieving the head of the help output
   * OptionsCont: added ```public String getHelpTail()``` for retrieving the tail of the help output
 
-## 1.0
+## version 1.0
 * base
