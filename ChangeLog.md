@@ -4,7 +4,7 @@
 * writing templates
 * writing configurations
 
-### Debugging
+### Debugging / Refactoring
 * correcting misspelled "synonyms"
 * improved error reporting
 * API extensions
