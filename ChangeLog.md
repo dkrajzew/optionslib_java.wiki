@@ -1,3 +1,11 @@
+## master
+### New features
+* [issue #6](https://github.com/DLR-VF/dkrajzew/optionslib_java/issues/6) added CSV-configurations support
+* 
+
+### Debugging / Refactoring
+
+
 ## version 1.2 (06.08.2021)
 
 ### New features
